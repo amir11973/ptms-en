@@ -1,0 +1,603 @@
+/* Main Menu & Settings */
+.main-menu-container {
+    background: none;
+    box-shadow: none;
+    padding: 0;
+    border: none;
+    width: 100%;
+    margin-top: 3rem;
+}
+.settings-grid, .strategy-hub-grid, .main-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+.main-menu-title {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--primary-color);
+    font-weight: 600;
+}
+.page-header h2 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.menu-item, .settings-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: var(--card-bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text-color);
+  box-shadow: 0 2px 5px var(--shadow-color);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-align: center;
+  }
+.menu-item:hover, .settings-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px var(--hover-shadow-color);
+}
+.menu-item .material-symbols-outlined, .settings-item .material-symbols-outlined {
+  font-size: 2.8rem;
+  color: var(--primary-color);
+}
+.menu-text, .settings-text {
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.notification-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: var(--danger-color);
+  color: var(--light-text-color);
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: bold;
+  border: 2px solid var(--card-bg-color);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+html[lang="fa"] .notification-badge {
+    right: auto;
+    left: 12px;
+}
+
+/* Create Project Page */
+.project-type-selector {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+.project-type-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  background-color: var(--card-bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text-color);
+  box-shadow: 0 2px 5px var(--shadow-color);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-align: center;
+}
+.project-type-option:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px var(--hover-shadow-color);
+}
+.project-type-option .material-symbols-outlined {
+  font-size: 3.5rem;
+  color: var(--primary-color);
+}
+
+/* Portfolio Page */
+.portfolio-filter-container {
+    margin-bottom: 1.5rem;
+}
+.portfolio-filter-container input {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+.portfolio-filter-container input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(0, 95, 115, 0.25);
+    outline: none;
+}
+
+.portfolio-container .portfolio-group {
+    margin-bottom: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.portfolio-group .group-header {
+    background-color: #f8f9fa;
+    padding: 1rem 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.group-content {
+    padding: 1rem;
+    background-color: #fff;
+}
+.portfolio-subgroup {
+    margin-bottom: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    overflow: hidden;
+}
+.portfolio-subgroup:last-child {
+    margin-bottom: 0;
+}
+.subgroup-header {
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #f8f9fa;
+}
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+    padding-inline-start: 1rem;
+}
+.project-card {
+    background: var(--card-bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+.project-card-header {
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--border-color);
+}
+.project-card-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+}
+.project-card-title .material-symbols-outlined {
+    font-size: 1.2rem;
+}
+.project-card-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.project-card-body {
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #495057;
+    flex-grow: 1;
+}
+.project-card-detail {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+.project-card-detail .material-symbols-outlined {
+    font-size: 1.1rem;
+}
+.project-status-badge {
+    padding: 0.25rem 0.6rem;
+    border-radius: 1rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: 1px solid;
+    white-space: nowrap;
+}
+.project-status-badge.status-planning { background-color: var(--status-planning-bg); color: var(--status-planning-text); border-color: var(--status-planning-text); }
+.project-status-badge.status-in-progress { background-color: var(--status-in-progress-bg); color: var(--status-in-progress-text); border-color: var(--status-in-progress-text); }
+.project-status-badge.status-on-hold { background-color: var(--status-on-hold-bg); color: var(--status-on-hold-text); border-color: var(--status-on-hold-text); }
+.project-status-badge.status-completed { background-color: var(--status-completed-bg); color: var(--status-completed-text); border-color: var(--status-completed-text); }
+
+/* Tree Node Progress Bars */
+.tree-node .progress-bar-container {
+    margin-top: 0.5rem;
+    height: 14px;
+}
+.tree-node .progress-bar-label {
+    font-size: 0.75rem;
+    text-shadow: none;
+    color: var(--text-color);
+}
+
+/* Large Modals: Gantt, WBS, Org Chart */
+.modal-content.gantt-modal,
+.modal-content.wbs-modal,
+.modal-content.org-chart-modal {
+    width: 95vw;
+    max-width: 95vw;
+    height: 90vh;
+}
+
+/* Organizational Chart Modal specific body */
+.org-chart-modal .modal-body {
+    overflow: auto;
+    padding: 1rem;
+}
+.org-chart-modal .tree-node.project {
+    cursor: default;
+    transition: all 0.2s;
+    text-align: left;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+html[lang="fa"] .org-chart-modal .tree-node.project {
+    text-align: right;
+}
+.org-chart-modal .tree-node.project:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px var(--hover-shadow-color);
+    border-color: var(--primary-color);
+}
+.org-project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.org-project-name {
+    font-weight: 500;
+}
+.org-project-header .action-icon {
+    padding: 0.2rem;
+    flex-shrink: 0;
+}
+.org-project-header .action-icon .material-symbols-outlined {
+    font-size: 1.2rem;
+}
+
+
+/* Kanban Board */
+.kanban-board {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    align-items: flex-start;
+}
+.kanban-column {
+    background-color: #f1f3f5;
+    border-radius: 8px;
+    padding: 0.75rem;
+    min-height: 400px;
+}
+.kanban-column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.25rem 0.5rem 1rem 0.5rem;
+    border-bottom: 2px solid var(--border-color);
+    margin-bottom: 1rem;
+}
+.kanban-column-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+.add-task-btn {
+    padding: 0.2rem;
+    line-height: 1;
+    border-radius: 50%;
+    background-color: transparent;
+    border: none;
+}
+.add-task-btn .material-symbols-outlined {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+.add-task-btn:hover {
+    background-color: var(--secondary-color);
+}
+.kanban-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+.kanban-card {
+    background-color: var(--card-bg-color);
+    border-radius: 6px;
+    box-shadow: 0 1px 3px var(--shadow-color);
+    padding: 0.75rem 1rem;
+    border-left: 5px solid;
+}
+.kanban-card.priority-Low { border-left-color: #6c757d; }
+.kanban-card.priority-Medium { border-left-color: #ffc107; }
+.kanban-card.priority-High { border-left-color: #dc3545; }
+
+.kanban-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+.kanban-card-desc {
+    font-weight: 500;
+    line-height: 1.4;
+    flex-grow: 1;
+}
+.kanban-card-actions {
+    display: flex;
+}
+.kanban-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+.kanban-card-detail {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+.kanban-card-detail .material-symbols-outlined {
+    font-size: 1rem;
+}
+.kanban-card-placeholder {
+    padding: 2rem;
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+    font-size: 0.9rem;
+}
+.kanban-card .action-icon:disabled {
+    opacity: 0.35;
+    pointer-events: none;
+    cursor: not-allowed;
+    background: transparent;
+}
+
+/* Schedule Tab */
+.schedule-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+.toolbar-actions-left {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+.toolbar-actions-right {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+.toolbar-actions-right label {
+    font-size: 0.9rem;
+    white-space: normal;
+    font-size: 0.9rem;
+    margin-right: -0.5rem;
+}
+html[lang="fa"] .toolbar-actions-right label {
+    margin-right: 0;
+    margin-left: -0.5rem;
+}
+.toolbar-actions-right select {
+    min-width: 140px;
+    font-size: 0.9rem;
+    padding: 0.4rem 0.6rem;
+    width: 150px;
+}
+.schedule-table-container {
+    max-height: 60vh;
+    overflow: auto;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+.schedule-table {
+    table-layout: fixed;
+    font-size: 0.9rem; /* Smaller font for the whole table */
+}
+.schedule-table th {
+    white-space: normal; /* Allow header text to wrap */
+    vertical-align: middle;
+    font-size: 0.8rem;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+.schedule-table td input,
+.schedule-table td select {
+    font-size: inherit;
+    padding: 0.4rem 0.6rem;
+}
+.schedule-table .progress-bar-container {
+    height: 30px;
+}
+.schedule-table .progress-bar-label {
+    font-size: 0.85rem;
+}
+.schedule-table .th-name { width: 25%; }
+.schedule-table .th-prereq { width: 15%; }
+.schedule-table .th-assign { width: 12%; }
+.schedule-table .th-short { width: 80px; }
+.schedule-table .th-date { width: 110px; }
+.schedule-table .th-actions { width: 90px; }
+.schedule-table .th-weight { width: 80px; }
+.schedule-table .th-progress { width: 12%; }
+
+.task-name-cell {
+    display: flex;
+    align-items: center;
+}
+.task-name-cell input {
+    border: none;
+    background: transparent;
+    padding: 0;
+    font-size: inherit;
+    width: 100%;
+}
+.task-name-cell input:focus {
+    box-shadow: none;
+    background: #fff;
+}
+.schedule-table .summary-row,
+.schedule-table .summary-row * {
+    font-weight: bold;
+}
+.expand-collapse-icon {
+    background: none;
+    border: none;
+    padding: 0.2rem;
+    line-height: 1;
+    cursor: pointer;
+    border-radius: 50%;
+}
+.expand-collapse-icon:hover {
+    background-color: var(--secondary-color);
+}
+.schedule-table .expand-collapse-icon .material-symbols-outlined {
+    font-size: 1.5rem;
+    color: black;
+    vertical-align: middle;
+}
+
+/* Sprints Tab */
+.sprints-container .sprint-group {
+    margin-bottom: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    overflow: hidden;
+}
+.sprints-container .sprint-group:last-child {
+    margin-bottom: 0;
+}
+.sprints-container .sprint-group .table-responsive {
+    padding: 1rem;
+    background-color: var(--card-bg-color);
+    border: none;
+}
+
+
+/* Calendar */
+.edit-calendar-container {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 2rem;
+}
+.calendar-sidebar {
+    display: flex;
+    flex-direction: column;
+}
+.calendar-sidebar-actions {
+    margin-top: auto;
+    padding-top: 2rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+}
+.calendar-sidebar-actions .action-button,
+.calendar-sidebar-actions .save-btn {
+    width: auto;
+    flex: 1;
+    justify-content: center;
+}
+.calendar-main {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem;
+}
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr));
+    gap: 2px;
+}
+.calendar-cell {
+    padding: 0.5rem;
+    height: 80px;
+    background-color: var(--card-bg-color);
+    border: 1px solid var(--border-color);
+    cursor: pointer;
+    transition: background-color 0.2s;
+    position: relative;
+}
+.calendar-cell.day-header {
+    background: #f8f9fa;
+    text-align: center;
+    height: auto;
+    font-weight: bold;
+    cursor: default;
+}
+.calendar-cell.other-month {
+    background: #f8f9fa;
+    color: #ccc;
+    cursor: default;
+}
+.calendar-cell:not(.other-month):not(.day-header):hover {
+    background-color: var(--secondary-color);
+}
+.calendar-cell.holiday-cell {
+    background-color: #e9ecef;
+}
+.calendar-cell.today-cell {
+    border-color: var(--primary-color);
+    font-weight: bold;
+}
+.holiday-dot {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    width: 6px;
+    height: 6px;
+    background: var(--danger-color);
+    border-radius: 50%;
+}
+.weekly-holiday-toggle label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
